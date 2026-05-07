@@ -47,6 +47,9 @@ export default function RootLayout({
             .bg-aws-orange { background-color: var(--aws-orange); }
             .bg-aws-dark { background-color: var(--aws-dark); }
             .bg-aws-blue { background-color: var(--aws-blue); }
+            .bg-aws-orange-gradient {
+              background: linear-gradient(135deg, #FF9900 0%, #FFB84D 100%);
+            }
             .text-white { color: white; }
             .text-aws-dark-gray { color: var(--aws-dark-gray); }
             .text-aws-light-gray { color: var(--aws-light-gray); }
@@ -65,23 +68,65 @@ export default function RootLayout({
             .mt-auto { margin-top: auto; }
 
             .text-center { text-align: center; }
+            .text-5xl { font-size: 3rem; line-height: 1.2; }
             .text-4xl { font-size: 2.25rem; line-height: 2.5rem; }
             .text-2xl { font-size: 1.5rem; line-height: 2rem; }
+            .text-xl { font-size: 1.25rem; line-height: 1.75rem; }
             .text-lg { font-size: 1.125rem; line-height: 1.75rem; }
             .text-sm { font-size: 0.875rem; line-height: 1.25rem; }
             .font-bold { font-weight: 700; }
             .font-semibold { font-weight: 600; }
 
             .rounded-lg { border-radius: 0.5rem; }
+            .rounded-xl { border-radius: 1rem; }
             .flex-1 { flex: 1 1 0%; }
+            .inline-block { display: inline-block; }
+            .max-w-4xl { max-width: 56rem; }
 
-            button {
+            button, .btn {
               cursor: pointer;
               border: none;
               transition: all 0.3s ease;
+              display: inline-block;
+              text-decoration: none;
             }
 
-            button:hover.bg-aws-dark { background-color: var(--aws-blue); }
+            button:hover.bg-aws-dark, .btn:hover.bg-aws-dark {
+              background-color: var(--aws-blue);
+            }
+
+            .btn.bg-aws-dark:hover {
+              background-color: var(--aws-blue);
+            }
+
+            /* Fade-in animation */
+            @keyframes fadeIn {
+              from {
+                opacity: 0;
+                transform: translateY(20px);
+              }
+              to {
+                opacity: 1;
+                transform: translateY(0);
+              }
+            }
+
+            .fade-in {
+              animation: fadeIn 0.8s ease-out forwards;
+            }
+
+            /* Responsive typography for mobile */
+            @media (max-width: 767px) {
+              .text-5xl { font-size: 2rem; line-height: 1.2; }
+              .text-xl { font-size: 1rem; line-height: 1.5; }
+            }
+
+            /* Responsive spacing for mobile */
+            @media (max-width: 767px) {
+              .py-16 { padding-top: 2.5rem; padding-bottom: 2.5rem; }
+              .px-8 { padding-left: 1.5rem; padding-right: 1.5rem; }
+              .mb-6 { margin-bottom: 1rem; }
+            }
           `
         }} />
       </head>
