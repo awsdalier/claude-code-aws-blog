@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { PostMetadata } from '../lib/posts';
 import { withBasePath } from '../lib/basePath';
 import ReadingTimeBadge from './ReadingTimeBadge';
+import CommentCount from './CommentCount';
 
 interface PostCardProps {
   post: PostMetadata;
@@ -26,6 +27,7 @@ export default function PostCard({ post }: PostCardProps) {
         <span className="post-card-author">{post.author}</span>
         <span className="post-card-divider">•</span>
         <ReadingTimeBadge minutes={post.readingTime} />
+        <CommentCount postId={post.slug} />
       </div>
 
       <div className="post-card-tags">
