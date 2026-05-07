@@ -1,13 +1,23 @@
 /**
  * Calculate estimated reading time for content
- * @param content - The text content to analyze
+ * @param content - The text content to analyze (markdown or plain text)
  * @returns Reading time in minutes
  */
 export function calculateReadingTime(content: string): number {
   const wordsPerMinute = 200; // Average reading speed
-  const words = content.trim().split(/\s+/).length;
+
+  // Remove markdown syntax for more accurate word count
+  const cleanContent = content
+    .replace(/```[\s\S]*?```/g, '') // Remove code blocks
+    .replace(/`[^`]*`/g, '') // Remove inline code
+    .replace(/[#*_~\[\]()]/g, '') // Remove markdown formatting
+    .replace(/!\[.*?\]\(.*?\)/g, '') // Remove images
+    .replace(/\[.*?\]\(.*?\)/g, ''); // Remove links
+
+  const words = cleanContent.trim().split(/\s+/).length;
   const minutes = words / wordsPerMinute;
-  return Math.ceil(minutes); // Round up to nearest minute
+
+  return Math.max(1, Math.ceil(minutes)); // Minimum 1 minute
 }
 
 /**

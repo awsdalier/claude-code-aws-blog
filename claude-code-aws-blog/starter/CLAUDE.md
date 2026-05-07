@@ -1,17 +1,33 @@
-# CLAUDE.md - AWS Blog Project
+# CLAUDE.md
 
-This file provides guidance to Claude Code when working with this AWS-themed blog project.
+This file provides guidance to Claude Code (claude.ai/code) when working with code in this repository.
 
 ## Project Overview
 
-This is a Next.js 14 blog built during the AWS Claude Code workshop. The blog demonstrates how to use Claude Code to build modern web applications with AWS branding and best practices.
+This is a blog about using Claude Code with AWS Bedrock. The blog teaches developers how to use Claude Code for AWS development, with posts covering:
 
-## AWS Design Requirements
+- **Bedrock Integration**: How to integrate Claude through AWS Bedrock into applications
+- **MCP Servers**: Building and using Model Context Protocol servers for enhanced Claude Code capabilities
+- **CI/CD Pipelines**: Automating AWS deployments with Claude Code assistance
+- **Best Practices**: Patterns and techniques for effective AI-assisted AWS development
 
-### Color Palette
+Built with Next.js 14 during the AWS Claude Code workshop, the blog itself demonstrates Claude Code workflows with AWS branding and design standards.
+
+**Note**: While package.json specifies Next.js 14.2.22, the workshop materials reference Next.js 15/16 features. The codebase currently uses Next.js 14 App Router conventions.
+
+## Design Requirements
+
+### Core Principles
+- **Primary Color**: AWS Orange (`#FF9900`) - Use for buttons, links, highlights, and primary accents
+- **Secondary Color**: AWS Dark (`#232F3E`) - Use for headers, primary text, and dark backgrounds
+- **Aesthetic**: Professional, technical design inspired by AWS documentation
+- **Responsive**: Mobile-first design approach
+- **Rendering**: Server-side rendering only (no client JavaScript) - use React Server Components
+
+### Complete Color Palette
 - **AWS Orange**: `#FF9900` - Primary accent color (buttons, links, highlights)
 - **AWS Dark**: `#232F3E` - Primary text and dark backgrounds
-- **AWS Blue**: `#146EB4` - Secondary accent (links, information)
+- **AWS Blue**: `#146EB4` - Tertiary accent (links, information)
 - **AWS Light Gray**: `#F2F3F3` - Light backgrounds and borders
 - **AWS Dark Gray**: `#545B64` - Secondary text
 
@@ -20,39 +36,63 @@ This is a Next.js 14 blog built during the AWS Claude Code workshop. The blog de
 - **Code**: Fira Code or monospace fallback
 - **Line Height**: 1.6 for body text, 1.2 for headings
 
-### Responsive Breakpoints
-- **Mobile**: < 768px
-- **Tablet**: 768px - 1024px
-- **Desktop**: > 1024px
+### Responsive Breakpoints (Mobile-First)
+- **Mobile**: < 768px (base styles, single column)
+- **Tablet**: 768px - 1024px (2-column layouts)
+- **Desktop**: > 1024px (3-column layouts, wider content)
 
 ## Key Files
 
-<!-- Students will add important files here using @ imports as they build -->
+### Essential Configuration Files
+
+**@package.json** - Defines all project dependencies including Next.js 14, React 18, markdown processing libraries (gray-matter, react-markdown, remark-gfm), TypeScript, Tailwind CSS 4, and development tools (prettier, eslint). Also contains npm scripts for dev, build, and formatting.
+
+**@next.config.js** - Next.js configuration with CloudFront proxy rewrites. Contains critical rewrite rule that maps `/proxy/3000/:path*` to `/:path*` for the workshop CloudFront environment. Also includes security headers (X-Frame-Options, X-Content-Type-Options).
+
+**@app/layout.tsx** - Root layout component with inline CSS and AWS theme variables. Uses inline `<style>` tag to bypass MIME type issues with CloudFront proxy. Defines CSS custom properties for AWS colors and utility classes. Includes site metadata, footer, and semantic HTML structure.
 
 ### Core Application
 - `app/page.tsx` - Home page with hero section and post list
-- `app/layout.tsx` - Root layout with metadata and footer
 - `app/globals.css` - Global styles and AWS theme variables
+- `app/components/ReadingTimeBadge.tsx` - Reading time component for blog posts
+- `app/lib/readingTime.ts` - Utility to calculate reading time from markdown
 
-### Blog Posts
-- `content/posts/` - Blog post markdown files (to be created)
+### Additional Configuration
+- `.env` - Environment variables (AWS credentials, Bedrock config, site URLs)
+- `tsconfig.json` - TypeScript configuration
+- `eslint.config.mjs` - ESLint configuration
+- `.prettierrc` - Prettier formatting rules
+
+### Blog Content
+- `content/posts/` - Blog post markdown files with frontmatter
 
 ## Development Workflow
 
 ### Running the Application
 ```bash
 npm install        # Install dependencies
-npm run dev        # Start development server on localhost:3000
+npm run dev        # Start development server (binds to 0.0.0.0:3000 for CloudFront access)
 npm run build      # Build for production
+npm run start      # Start production server
 npm run lint       # Run ESLint
+npm run format     # Format code with Prettier
 ```
 
+**Important**: The dev server uses `--hostname 0.0.0.0` to be accessible through CloudFront proxy in the workshop environment.
+
 ### Code Style
-- Use TypeScript for type safety
-- Follow React Server Components pattern (Next.js 15)
-- Use Tailwind CSS utility classes
+- Use TypeScript for type safety with strict types
+- Follow React Server Components pattern (Next.js 14 App Router)
+- Use Tailwind CSS utility classes for all styling
 - Keep components small and focused
 - Add comments for complex logic
+
+### Blog Component Guidelines
+When creating blog components:
+- **Always use TypeScript** with strict types
+- **Always use Tailwind CSS** for styling (no custom CSS unless necessary)
+- **Follow AWS color scheme** defined in Design Requirements section
+- **Store blog posts** as MDX files in `/content/posts/` directory
 
 ## AWS Theme Usage
 
@@ -89,9 +129,10 @@ https://{cloudfront-url}/proxy/3000/
 
 **Navigation Requirements:**
 - ALL `Link` components must output full paths: `/proxy/3000/posts/slug`
-- Use the `withBasePath()` helper from `app/lib/basePath.ts`
+- Create and use a `withBasePath()` helper (in `app/lib/basePath.ts`) for all Link hrefs
 - Example: `<Link href={withBasePath('/posts/slug')}>`
-- The helper adds `/proxy/3000/` to all internal navigation URLs
+- The helper adds `/proxy/3000/` prefix to all internal navigation URLs
+- **Note**: This helper file doesn't exist yet - create it when implementing navigation
 
 **Configuration Approach:**
 - ✅ DO use `next.config.js` rewrites for server-side routing
@@ -145,18 +186,28 @@ This project is built progressively through workshop exercises:
 - **Exercise 013**: Multiple hooks composition
 - **Exercise 014**: Claude Code SDK integration
 
+## Environment Variables
+
+The `.env` file contains configuration templates for:
+- **AWS/Bedrock**: AWS credentials, region, Bedrock model ID
+- **Next.js**: Base path (`/proxy/3000`), site URL (CloudFront domain)
+- **Blog**: Posts per page, draft mode enablement
+- **Optional**: Analytics (Google Analytics), newsletter/contact APIs
+
+Most variables are commented out by default. Uncomment and configure as needed for specific workshop exercises.
+
 ## Common Tasks
 
 ### Adding a New Blog Post
-<!-- Students will create a custom command for this in Exercise 007 -->
+Create markdown files in `content/posts/` with proper frontmatter. A custom `/new-aws-post` command will be built in Exercise 007 to automate this.
 
 ### Testing Visual Changes
-<!-- Students will use Playwright MCP server for this in Exercise 008 -->
+Use Playwright MCP server (Exercise 008) to capture screenshots and verify responsive design across breakpoints.
 
 ### Git Workflow
 - Make frequent commits with descriptive messages
 - Use branches for features
-- Let Claude help with commit messages
+- Let Claude help with commit messages and PR creation
 
 ## Hooks Implementation
 
@@ -233,7 +284,19 @@ When working on this project:
 - Use React Server Components by default
 - Only use "use client" when necessary (interactivity, hooks)
 
+## Architecture Notes
+
+### Markdown Processing
+- Uses `gray-matter` to parse frontmatter from markdown files
+- `react-markdown` with `remark-gfm` renders markdown content with GitHub-flavored extensions
+- Reading time calculated with custom utility in `app/lib/readingTime.ts`
+
+### Component Patterns
+- Server Components by default (no "use client" unless needed)
+- Client Components only for interactivity (future: dark mode toggle, comment forms)
+- Tailwind utility classes for styling (AWS theme colors defined in `globals.css`)
+- TypeScript for type safety across all components
+
 ## Memory Mode Instructions
 
-<!-- Students will add custom instructions here in Exercise 004 -->
-<!-- Example: "Always use AWS orange (#FF9900) for primary buttons" -->
+Custom project preferences can be added here in Exercise 004.
