@@ -1,0 +1,116 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "AWS | Claude Code Blog" [ref=e5] [cursor=pointer]:
+        - /url: /proxy/3000
+        - generic [ref=e6]:
+          - generic [ref=e7]: AWS
+          - generic [ref=e8]: "|"
+          - generic [ref=e9]: Claude Code Blog
+      - navigation [ref=e10]:
+        - link "Home" [ref=e11] [cursor=pointer]:
+          - /url: /proxy/3000
+        - link "Posts" [ref=e12] [cursor=pointer]:
+          - /url: /proxy/3000/posts
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: /proxy/3000/about
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - link "← Back to All Posts" [ref=e16] [cursor=pointer]:
+        - /url: /proxy/3000
+      - generic [ref=e17]:
+        - generic [ref=e18]: GETTING STARTED
+        - heading "Getting Started with Claude Code on AWS" [level=1] [ref=e19]
+        - generic [ref=e20]:
+          - time [ref=e21]: 2025-10-22
+          - generic [ref=e22]: •
+          - generic [ref=e23]: by Sarah Chen
+          - generic [ref=e24]: •
+          - generic [ref=e25]:
+            - img [ref=e26]
+            - generic [ref=e28]: 2 min read
+        - generic [ref=e29]:
+          - generic [ref=e30]: AWS
+          - generic [ref=e31]: Claude Code
+          - generic [ref=e32]: Bedrock
+      - generic [ref=e33]:
+        - heading "Getting Started with Claude Code on AWS" [level=1] [ref=e34]
+        - paragraph [ref=e35]: Welcome to the world of AI-powered development with Claude Code and AWS Bedrock! This guide will walk you through the essential setup steps and introduce you to the powerful capabilities of combining Claude's intelligence with AWS's robust infrastructure.
+        - heading "What is Claude Code?" [level=2] [ref=e36]
+        - paragraph [ref=e37]: "Claude Code is Anthropic's official CLI tool that brings Claude's AI capabilities directly into your development workflow. When integrated with AWS Bedrock, you unlock enterprise-grade AI assistance for:"
+        - list [ref=e38]:
+          - listitem [ref=e39]:
+            - strong [ref=e40]: Code Generation
+            - text: ": Write boilerplate, implement features, and scaffold projects"
+          - listitem [ref=e41]:
+            - strong [ref=e42]: Debugging
+            - text: ": Identify issues and suggest fixes across your codebase"
+          - listitem [ref=e43]:
+            - strong [ref=e44]: Documentation
+            - text: ": Generate comprehensive docs from existing code"
+          - listitem [ref=e45]:
+            - strong [ref=e46]: Refactoring
+            - text: ": Modernize legacy code with best practices"
+        - heading "Setting Up AWS Bedrock" [level=2] [ref=e47]
+        - paragraph [ref=e48]: "Before you can use Claude Code with AWS, you'll need to configure AWS Bedrock access:"
+        - heading "Prerequisites" [level=3] [ref=e49]
+        - list [ref=e50]:
+          - listitem [ref=e51]: An AWS account with Bedrock access enabled
+          - listitem [ref=e52]: AWS CLI installed and configured
+          - listitem [ref=e53]: Appropriate IAM permissions for Bedrock
+        - heading "Configuration Steps" [level=3] [ref=e54]
+        - code [ref=e56]: "# Configure AWS credentials aws configure # Request Bedrock model access in AWS Console # Navigate to: Bedrock > Model Access > Request Access # Verify access aws bedrock list-foundation-models --region us-east-1"
+        - heading "Installing Claude Code" [level=2] [ref=e57]
+        - paragraph [ref=e58]: "Install Claude Code via npm:"
+        - code [ref=e60]: npm install -g @anthropic-ai/claude-code
+        - paragraph [ref=e61]: "Configure it to use AWS Bedrock:"
+        - code [ref=e63]: claude-code config set provider aws-bedrock claude-code config set region us-east-1 claude-code config set model anthropic.claude-v2
+        - heading "Your First Claude Code Session" [level=2] [ref=e64]
+        - paragraph [ref=e65]: "Start a new session in your project directory:"
+        - code [ref=e67]: cd your-project claude-code
+        - paragraph [ref=e68]: "Try these starter prompts:"
+        - list [ref=e69]:
+          - listitem [ref=e70]: "\"Analyze the architecture of this codebase\""
+          - listitem [ref=e71]: "\"Help me debug the authentication flow\""
+          - listitem [ref=e72]: "\"Generate unit tests for the user service\""
+        - heading "Best Practices" [level=2] [ref=e73]
+        - heading "Context Management" [level=3] [ref=e74]
+        - paragraph [ref=e75]: "Claude Code works best when given clear context:"
+        - list [ref=e76]:
+          - listitem [ref=e77]:
+            - text: Use the
+            - code [ref=e78]: /init
+            - text: command to analyze your codebase
+          - listitem [ref=e79]:
+            - text: Reference specific files with
+            - code [ref=e80]: "@filename"
+          - listitem [ref=e81]: Provide relevant error messages and logs
+        - heading "Security Considerations" [level=3] [ref=e82]
+        - paragraph [ref=e83]: "When working with AWS Bedrock:"
+        - list [ref=e84]:
+          - listitem [ref=e85]: Never commit AWS credentials to version control
+          - listitem [ref=e86]: Use IAM roles with least-privilege access
+          - listitem [ref=e87]: Rotate credentials regularly
+          - listitem [ref=e88]: Review generated code before deploying
+        - heading "Cost Optimization" [level=3] [ref=e89]
+        - paragraph [ref=e90]: "Monitor your AWS Bedrock usage:"
+        - list [ref=e91]:
+          - listitem [ref=e92]: Set billing alarms in CloudWatch
+          - listitem [ref=e93]: Use smaller models for simple tasks
+          - listitem [ref=e94]: Cache common responses when possible
+          - listitem [ref=e95]: Implement request throttling
+        - heading "Next Steps" [level=2] [ref=e96]
+        - paragraph [ref=e97]: "Now that you have Claude Code running with AWS Bedrock, explore these advanced topics:"
+        - list [ref=e98]:
+          - listitem [ref=e99]: Building custom MCP servers for your tools
+          - listitem [ref=e100]: Integrating Claude Code into CI/CD pipelines
+          - listitem [ref=e101]: Creating team-wide development standards
+          - listitem [ref=e102]: Automating code reviews with Claude
+        - heading "Conclusion" [level=2] [ref=e103]
+        - paragraph [ref=e104]: Claude Code on AWS Bedrock represents a powerful combination for modern development teams. By following these setup steps and best practices, you're ready to leverage AI assistance throughout your development workflow.
+        - paragraph [ref=e105]: Stay tuned for more advanced guides on MCP servers, CI/CD integration, and enterprise deployment patterns!
+      - link "← Back to All Posts" [ref=e107] [cursor=pointer]:
+        - /url: /proxy/3000
+  - contentinfo [ref=e108]:
+    - paragraph [ref=e110]: Built with Claude Code on AWS | Workshop Exercise
+  - alert [ref=e111]

@@ -1,0 +1,330 @@
+[     341ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38559
+[   90454ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:186
+[   90650ms] [LOG] [Fast Refresh] done in 195ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:43
+[  104061ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:186
+[  104164ms] [LOG] [Fast Refresh] done in 104ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:43
+[  114336ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:186
+[  114600ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[  116004ms] [LOG] [Fast Refresh] done in 1668ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:43
+[  116955ms] [LOG] [Fast Refresh] done in 2619ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:43
+[  117141ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/app-index.js:32
+[  117283ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=1p60s:0
+[  117322ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=1p60s:0
+[  117355ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/?_rsc=1p60s:0
+[  117402ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  117770ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  117821ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  117816ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  117818ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  150509ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  150683ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  150702ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  150702ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  150706ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  150774ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[  150989ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  151472ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  151492ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/_next/static/webpack/1268637be5fed128.webpack.hot-update.json:0
+[  151492ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:347
+[  151505ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/favicon.ico:0
+[  151525ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  151699ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  151712ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  151713ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  151715ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  160913ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  161198ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  161231ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/_next/static/webpack/1268637be5fed128.webpack.hot-update.json:0
+[  161231ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:347
+[  161269ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  161457ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  161470ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  161470ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  161471ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  172047ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  172186ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  172198ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/_next/static/webpack/1268637be5fed128.webpack.hot-update.json:0
+[  172198ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:347
+[  172229ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  172402ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  172416ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  172416ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  172417ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  177211ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  177433ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  177465ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/_next/static/webpack/1268637be5fed128.webpack.hot-update.json:0
+[  177465ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:347
+[  177500ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  177676ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  177688ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  177686ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  177688ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  185779ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  185967ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  185988ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  185985ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  185986ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  193803ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  193933ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+
+Import trace for requested module:
+./app/components/PostCard.tsx
+./app/components/PostList.tsx
+./app/page.tsx @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  193948ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/_next/static/webpack/1268637be5fed128.webpack.hot-update.json:0
+[  193948ms] [WARNING] [Fast Refresh] performing full reload
+
+Fast Refresh will perform a full reload when you edit a file that's imported by modules outside of the React rendering tree.
+You might have a file which exports a React component but also exports a value that is imported by a non-React component file.
+Consider migrating the non-React component export to a separate file and importing it into both files.
+
+It is also possible the parent component of the component you edited is a class component, which disables Fast Refresh.
+Fast Refresh requires at least one parent function component in your React tree. @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:347
+[  193977ms] [ERROR] Failed to load resource: the server responded with a status of 500 (Internal Server Error) @ http://localhost:3000/:0
+[  194160ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///./node_modules/react-dom/cjs/react-dom.development.js:29889
+[  194174ms] ModuleBuildError: Module build failed (from ./node_modules/next/dist/build/webpack/loaders/next-swc-loader.js):
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2)
+    at processResult (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:400590)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/webpack/bundle5.js:28:402302)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:8645)
+    at <unknown> (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:5019)
+    at r.callback (file:///claude_code_project/claude-code-aws-blog/starter/node_modules/next/dist/compiled/loader-runner/LoaderRunner.js:1:4039)
+[  194173ms] [LOG] [HMR] connected @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/websocket.js:38
+[  194175ms] [ERROR] ./app/components/PostCard.tsx
+Error: Failed to read source code from /claude_code_project/claude-code-aws-blog/starter/app/components/PostCard.tsx
+
+Caused by:
+    No such file or directory (os error 2) @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/internal/helpers/hydration-error-info.js:62
+[  228603ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:221
+[  228947ms] [ERROR] Failed to load resource: the server responded with a status of 404 (Not Found) @ http://localhost:3000/_next/static/webpack/1268637be5fed128.webpack.hot-update.json:0
+[  228947ms] [WARNING] [Fast Refresh] performing full reload because your application had an unrecoverable error @ webpack-internal:///./node_modules/next/dist/client/components/react-dev-overlay/pages/hot-reloader-client.js:349
+[  229353ms] [INFO] %cDownload the React DevTools for a better development experience: https://reactjs.org/link/react-devtools font-weight:bold @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/compiled/react-dom/cjs/react-dom.development.js:38559
+[  238969ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:186
+[  239102ms] [LOG] [Fast Refresh] done in 134ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:43
+[  245926ms] [LOG] [Fast Refresh] rebuilding @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:186
+[  246028ms] [LOG] [Fast Refresh] done in 102ms @ webpack-internal:///(app-pages-browser)/./node_modules/next/dist/client/components/react-dev-overlay/app/hot-reloader-client.js:43

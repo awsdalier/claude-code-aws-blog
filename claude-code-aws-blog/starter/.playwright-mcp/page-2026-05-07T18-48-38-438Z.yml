@@ -1,0 +1,87 @@
+- generic [active] [ref=e1]:
+  - banner [ref=e2]:
+    - generic [ref=e4]:
+      - link "AWS | Claude Code Blog" [ref=e5] [cursor=pointer]:
+        - /url: /proxy/3000
+        - generic [ref=e6]:
+          - generic [ref=e7]: AWS
+          - generic [ref=e8]: "|"
+          - generic [ref=e9]: Claude Code Blog
+      - navigation [ref=e10]:
+        - link "Home" [ref=e11] [cursor=pointer]:
+          - /url: /proxy/3000
+        - link "Posts" [ref=e12] [cursor=pointer]:
+          - /url: /proxy/3000/posts
+        - link "About" [ref=e13] [cursor=pointer]:
+          - /url: /proxy/3000/about
+  - main [ref=e14]:
+    - generic [ref=e15]:
+      - generic [ref=e17]:
+        - heading "Build AI-Powered Applications with Claude Code on AWS" [level=1] [ref=e18]
+        - paragraph [ref=e19]: Learn how to leverage Claude Code with AWS Bedrock to build intelligent applications. Discover integration patterns, MCP servers, CI/CD workflows, and industry best practices for AI-powered development.
+        - link "Explore AWS Bedrock" [ref=e20] [cursor=pointer]:
+          - /url: "#"
+      - generic [ref=e22]:
+        - heading "Recent Posts" [level=2] [ref=e23]
+        - generic [ref=e24]:
+          - article [ref=e25]:
+            - generic [ref=e27]: Database
+            - 'link "Optimizing DynamoDB Queries: A Complete Guide to Performance and Cost Efficiency" [ref=e28] [cursor=pointer]':
+              - /url: /proxy/3000/posts/2026-05-07-dynamodb-query-optimization
+              - 'heading "Optimizing DynamoDB Queries: A Complete Guide to Performance and Cost Efficiency" [level=3] [ref=e29]'
+            - paragraph [ref=e30]: Learn how to optimize your Amazon DynamoDB queries for better performance and lower costs. This guide covers query patterns, indexing strategies, and best practices to help you get the most out of your NoSQL database with Claude Code assistance.
+            - generic [ref=e31]:
+              - time [ref=e32]: 2026-05-07
+              - generic [ref=e33]: by
+              - generic [ref=e34]: AWS Developer
+            - generic [ref=e35]:
+              - generic [ref=e36]: AWS
+              - generic [ref=e37]: DynamoDB
+              - generic [ref=e38]: Performance
+              - generic [ref=e39]: Query Optimization
+              - generic [ref=e40]: Claude Code
+          - article [ref=e41]:
+            - generic [ref=e43]: GETTING STARTED
+            - link "Getting Started with Claude Code on AWS" [ref=e44] [cursor=pointer]:
+              - /url: /proxy/3000/posts/getting-started-with-claude-code-on-aws
+              - heading "Getting Started with Claude Code on AWS" [level=3] [ref=e45]
+            - paragraph [ref=e46]: Learn how to set up Claude Code with AWS Bedrock for AI-powered development workflows.
+            - generic [ref=e47]:
+              - time [ref=e48]: 2025-10-22
+              - generic [ref=e49]: by
+              - generic [ref=e50]: Sarah Chen
+            - generic [ref=e51]:
+              - generic [ref=e52]: AWS
+              - generic [ref=e53]: Claude Code
+              - generic [ref=e54]: Bedrock
+          - article [ref=e55]:
+            - generic [ref=e57]: MCP
+            - link "Building Custom MCP Servers for Claude Code" [ref=e58] [cursor=pointer]:
+              - /url: /proxy/3000/posts/building-custom-mcp-servers
+              - heading "Building Custom MCP Servers for Claude Code" [level=3] [ref=e59]
+            - paragraph [ref=e60]: Discover how to build custom Model Context Protocol servers that extend Claude Code's capabilities.
+            - generic [ref=e61]:
+              - time [ref=e62]: 2025-10-20
+              - generic [ref=e63]: by
+              - generic [ref=e64]: David Kim
+            - generic [ref=e65]:
+              - generic [ref=e66]: MCP
+              - generic [ref=e67]: Servers
+              - generic [ref=e68]: Development
+          - article [ref=e69]:
+            - generic [ref=e71]: AWS
+            - link "AWS Bedrock Integration Patterns with Claude Code" [ref=e72] [cursor=pointer]:
+              - /url: /proxy/3000/posts/aws-bedrock-integration-patterns
+              - heading "AWS Bedrock Integration Patterns with Claude Code" [level=3] [ref=e73]
+            - paragraph [ref=e74]: Explore different patterns for integrating Claude Code with AWS Bedrock in your applications and workflows.
+            - generic [ref=e75]:
+              - time [ref=e76]: 2025-10-18
+              - generic [ref=e77]: by
+              - generic [ref=e78]: Maria Rodriguez
+            - generic [ref=e79]:
+              - generic [ref=e80]: AWS
+              - generic [ref=e81]: Bedrock
+              - generic [ref=e82]: Integration
+  - contentinfo [ref=e83]:
+    - paragraph [ref=e85]: Built with Claude Code on AWS | Workshop Exercise
+  - alert [ref=e86]
