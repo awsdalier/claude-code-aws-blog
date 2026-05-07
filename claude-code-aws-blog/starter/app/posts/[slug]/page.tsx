@@ -5,6 +5,7 @@ import remarkGfm from 'remark-gfm';
 import { getAllPosts, getPostBySlug } from '../../lib/posts';
 import { withBasePath } from '../../lib/basePath';
 import ReadingTimeBadge from '../../components/ReadingTimeBadge';
+import Comments from '../../components/Comments';
 
 interface PostPageProps {
   params: {
@@ -83,6 +84,8 @@ export default function PostPage({ params }: PostPageProps) {
           {post.content}
         </ReactMarkdown>
       </div>
+
+      <Comments postId={post.slug} />
 
       <div className="mt-16">
         <Link href={withBasePath('/')} className="back-link">
